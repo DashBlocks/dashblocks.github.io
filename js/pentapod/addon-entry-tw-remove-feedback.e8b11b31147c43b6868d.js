@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(self.webpackChunkGUI)?self.webpackChunkGUI:self.webpackChunkGUI=[]).push([[8169],{83862(a,e,s){s.r(e);let r={"remove-feedback.css":s(60982).A};s.d(e,["resources",0,r])},60982(a,e,s){var r=s(31601),c=s.n(r),n=s(76314),k=s.n(n)()(c());k.push([a.id,'a[class^="menu-bar_feedback-link_"] {\n  display: none;\n}\n',""]),s.d(e,["A",0,k])}}]);
